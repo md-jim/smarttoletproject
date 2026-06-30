@@ -1,0 +1,258 @@
+.hero {
+  padding: 120px 0 80px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-left {
+  animation: fadeInLeft 0.6s ease;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.typed-text {
+  background: linear-gradient(135deg, var(--golden), var(--golden-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.cursor {
+  display: inline-block;
+  width: 3px;
+  margin-left: 2px;
+  background: var(--golden);
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  color: var(--white-dimmed);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.btn-primary {
+  padding: 14px 32px;
+  background: linear-gradient(135deg, var(--golden), var(--golden-dark));
+  color: var(--charcoal-black);
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: var(--glow-golden);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+.hero-stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.stat h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--golden), var(--golden-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.stat p {
+  color: var(--white-dimmed);
+  font-size: 0.85rem;
+}
+
+.hero-right {
+  animation: fadeInRight 0.6s ease;
+}
+
+.search-card {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: var(--shadow);
+}
+
+.search-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search-header h3 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+  background: linear-gradient(135deg, var(--golden), var(--golden-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.search-header p {
+  color: var(--white-dimmed);
+}
+
+.search-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 12px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--white-dim);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab-btn.active {
+  background: linear-gradient(135deg, var(--golden), var(--golden-dark));
+  color: var(--charcoal-black);
+  border-color: transparent;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: var(--glass);
+  padding: 12px 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border: 1px solid var(--glass-border);
+}
+
+.form-icon {
+  font-size: 1.5rem;
+}
+
+.form-content {
+  flex: 1;
+}
+
+.form-content label {
+  font-size: 0.7rem;
+  color: var(--white-dimmed);
+  display: block;
+  margin-bottom: 5px;
+}
+
+.search-select {
+  width: 100%;
+  padding: 8px 0;
+  background: transparent;
+  border: none;
+  font-size: 0.95rem;
+  color: var(--white);
+  cursor: pointer;
+}
+
+.search-select option {
+  background: var(--charcoal-black);
+  color: var(--white);
+}
+
+.search-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.search-btn {
+  flex: 2;
+  padding: 14px;
+  background: linear-gradient(135deg, var(--golden), var(--golden-dark));
+  color: var(--charcoal-black);
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--glow-golden);
+}
+
+.reset-btn {
+  flex: 1;
+  padding: 14px;
+  background: var(--glass);
+  color: var(--white-dim);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
+  background: var(--glass-hover);
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 968px) {
+  .hero-wrapper {
+    grid-template-columns: 1fr;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+  }
+}

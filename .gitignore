@@ -1,0 +1,18 @@
+# React
+my-app/node_modules/
+my-app/dist/
+my-app/build/
+
+# Go
+smarttolet-backend/bin/
+
+# Environment files
+my-app/.env
+smarttolet-backend/.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
